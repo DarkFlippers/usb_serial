@@ -1,3 +1,13 @@
+## 0.5.2+qunleashed.1
+* Replace `jcenter()` with `mavenCentral()` in the Android build. Gradle 9 removed
+  `jcenter()`, so an app on AGP 9 failed while evaluating this plugin. Nothing
+  else changes: the code is upstream's 0.5.2.
+
+## 0.5.2
+* Android 14 compatibility improvements
+* Gradle build fixes
+* Updated readme
+
 ## 0.5.1
 * Improve Java handling of null pointers.
 * Update gradle version on sample.
