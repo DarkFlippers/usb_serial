@@ -1,9 +1,11 @@
 [![Pub](https://img.shields.io/pub/v/usb_serial.svg)](https://pub.dartlang.org/packages/usb_serial) [![Flutter](https://github.com/altera2015/usbserial/actions/workflows/flutter.yml/badge.svg)](https://github.com/altera2015/usbserial/actions/workflows/flutter.yml)
 
-> **This is the DarkFlippers fork, used by qUnleashed.** The `qunleashed`
-> branch is upstream's 0.5.2 with `jcenter()` replaced by `mavenCentral()`, so
-> it builds on Gradle 9. qUnleashed drops it once it moves to upstream's 0.6.0,
-> which already builds there but changes the Android drivers.
+> **This is the DarkFlippers fork, and nothing uses it any more.** The
+> `qunleashed` branch is upstream's 0.5.2 with `jcenter()` replaced by
+> `mavenCentral()`, so it builds on Gradle 9. qUnleashed needed it until 0.19.0
+> and takes `usb_serial` 0.6 from pub.dev since
+> [DarkFlippers/qUnleashed#732](https://github.com/DarkFlippers/qUnleashed/pull/732).
+> The branch stays so that older qUnleashed commits still build.
 
 # usb_serial
 
